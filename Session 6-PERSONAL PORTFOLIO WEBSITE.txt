@@ -1,0 +1,425 @@
+Session 6-PERSONAL PORTFOLIO WEBSITE
+
+1. WHAT IS A PERSONAL PORTFOLIO?
+
+A Personal Portfolio is a website that
+displays personal and professional information.
+
+It helps students and professionals
+show their skills, education and projects.
+
+USES:
+
+1. Display personal information.
+2. Show educational qualifications.
+3. Display technical skills.
+4. Showcase completed projects.
+5. Share contact information.
+6. Build an online identity.
+
+
+2. IMPORTANT PORTFOLIO SECTIONS
+
+1. Home
+2. About Me
+3. Education
+4. Technical Skills
+5. Projects
+6. Hobbies
+7. Contact
+
+
+3. HTML FILE STRUCTURE
+
+Create a folder:
+
+PersonalPortfolio/
+
+    index.html
+    images/
+        profile.jpg
+
+Note:
+index.html is the main webpage.
+
+
+4. NAVIGATION MENU
+
+Navigation allows users to move
+between different webpage sections.
+
+Example:
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+
+5. IMAGE GALLERY
+
+The image tag displays images.
+
+Example:
+
+<img src="images/profile.jpg"
+     alt="My Profile"
+     width="200">
+
+
+6. TABLE FOR EDUCATION
+
+Tables are used to display
+educational information.
+
+Example:
+
+<table border="1">
+
+<tr>
+    <th>Qualification</th>
+    <th>Year</th>
+    <th>Percentage</th>
+</tr>
+
+<tr>
+    <td>HSC</td>
+    <td>2024</td>
+    <td>75%</td>
+</tr>
+
+</table>
+
+
+==================================================
+             COMPLETE PRACTICAL CODE
+==================================================
+
+FILE NAME: index.html
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+    content="Personal Portfolio Website">
+
+    <title>My Personal Portfolio</title>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>MY PERSONAL PORTFOLIO</h1>
+
+        <p>Welcome to My Website</p>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="#home">Home</a> |
+
+        <a href="#about">About</a> |
+
+        <a href="#education">Education</a> |
+
+        <a href="#skills">Skills</a> |
+
+        <a href="#projects">Projects</a> |
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+
+    <hr>
+
+
+    <!-- HOME SECTION -->
+
+    <main>
+
+        <section id="home">
+
+            <h2>Home</h2>
+
+            <h3>Hello, I am Rahul</h3>
+
+            <p>
+                I am a student learning
+                Web Development.
+            </p>
+
+            <img src="images/profile.jpg"
+                 alt="My Profile Photo"
+                 width="200">
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                My name is Rahul.
+
+                I am interested in technology,
+                programming and web development.
+
+                My goal is to become a
+                professional software developer.
+            </p>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- EDUCATION SECTION -->
+
+        <section id="education">
+
+            <h2>Education Details</h2>
+
+            <table border="1">
+
+                <tr>
+                    <th>Qualification</th>
+                    <th>Year</th>
+                    <th>Percentage</th>
+                </tr>
+
+                <tr>
+                    <td>SSC</td>
+                    <td>2022</td>
+                    <td>80%</td>
+                </tr>
+
+                <tr>
+                    <td>HSC</td>
+                    <td>2024</td>
+                    <td>75%</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- SKILLS SECTION -->
+
+        <section id="skills">
+
+            <h2>Technical Skills</h2>
+
+            <ul>
+
+                <li>HTML</li>
+
+                <li>CSS</li>
+
+                <li>JavaScript</li>
+
+                <li>Python</li>
+
+                <li>Java</li>
+
+            </ul>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- PROJECTS SECTION -->
+
+        <section id="projects">
+
+            <h2>My Projects</h2>
+
+            <article>
+
+                <h3>Student Management System</h3>
+
+                <p>
+                    A project used to manage
+                    student information.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A website to display
+                    my personal information.
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- HOBBIES SECTION -->
+
+        <section id="hobbies">
+
+            <h2>My Hobbies</h2>
+
+            <ol>
+
+                <li>Reading</li>
+
+                <li>Coding</li>
+
+                <li>Learning New Technologies</li>
+
+                <li>Playing Games</li>
+
+            </ol>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <p>Email: rahul@example.com</p>
+
+            <p>Mobile: 9876543210</p>
+
+            <a href="https://www.linkedin.com/"
+               target="_blank">
+                LinkedIn Profile
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <hr>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Copyright &copy; 2026
+            My Personal Portfolio
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+
+
+==================================================
+             PRACTICAL EXECUTION
+==================================================
+
+STEP 1:
+Create a folder named PersonalPortfolio.
+
+STEP 2:
+Open Notepad or Notepad++.
+
+STEP 3:
+Write the HTML code.
+
+STEP 4:
+Save the file as index.html.
+
+STEP 5:
+Create an images folder.
+
+STEP 6:
+Add your profile photo as profile.jpg.
+
+STEP 7:
+Open index.html in Google Chrome.
+
+STEP 8:
+Click navigation links and test
+all website sections.
+
+
+==================================================
+                  HOMEWORK
+==================================================
+
+THEORY QUESTIONS:
+
+1. What is a Personal Portfolio?
+2. Explain the importance of a portfolio.
+3. What is the use of navigation?
+4. Why do we use the main tag?
+5. What is the use of the footer tag?
+
+PRACTICAL ASSIGNMENT:
+
+Create your own Personal Portfolio.
+
+Requirements:
+
+1. Your Name
+2. Your Profile Photo
+3. About Me
+4. Education Details
+5. Technical Skills
+6. Completed Projects
+7. Hobbies
+8. Contact Information
+9. Navigation Menu
+10. Footer
+
+REAL-WORLD TASK:
+
+Create a professional Student Portfolio
+for job and internship applications.
+
+IMPORTANT:
+Use your own information.
+Do not copy the sample information.

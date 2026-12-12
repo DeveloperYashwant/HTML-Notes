@@ -1,0 +1,394 @@
+Session 3-FORMS AND INPUT ELEMENTS
+
+1. WHAT IS AN HTML FORM?
+
+An HTML Form is used to collect information
+from users.
+
+Forms are commonly used for:
+
+1. Student Registration
+2. Login Pages
+3. Contact Forms
+4. Feedback Forms
+5. Job Application Forms
+6. Online Admission Forms
+
+Example:
+When a student registers for a course,
+the website collects name, email, mobile
+number and other details.
+
+
+2. FORM TAG
+
+The <form> tag is used to create an HTML form.
+
+Syntax:
+
+<form>
+    Form Elements
+</form>
+
+Important Attributes:
+
+action = Specifies where form data is sent.
+
+method = Specifies how form data is submitted.
+
+GET = Sends data through URL parameters.
+
+POST = Sends data in the request body.
+
+
+3. TEXT INPUT
+
+The text input is used to accept normal text
+from the user.
+
+Example:
+
+<label>Student Name:</label>
+
+<input type="text"
+       placeholder="Enter Your Name">
+
+
+4. PASSWORD INPUT
+
+The password input is used to accept
+password information.
+
+Example:
+
+<label>Password:</label>
+
+<input type="password"
+       placeholder="Enter Password">
+
+
+5. EMAIL INPUT
+
+The email input is used to accept
+an email address.
+
+Example:
+
+<label>Email:</label>
+
+<input type="email"
+       placeholder="Enter Email">
+
+
+6. NUMBER INPUT
+
+The number input is used to accept
+numeric values.
+
+Example:
+
+<label>Age:</label>
+
+<input type="number"
+       min="1"
+       max="100">
+
+
+7. DATE INPUT
+
+The date input is used to select a date.
+
+Example:
+
+<label>Date of Birth:</label>
+
+<input type="date">
+
+
+8. RADIO BUTTON
+
+Radio buttons are used when the user
+must select only one option from a group.
+
+Example:
+
+<label>Gender:</label>
+
+<input type="radio" name="gender" value="Male">
+Male
+
+<input type="radio" name="gender" value="Female">
+Female
+
+
+9. CHECKBOX
+
+Checkboxes allow users to select
+one or multiple options.
+
+Example:
+
+<label>Select Your Skills:</label>
+
+<input type="checkbox" value="HTML">
+HTML
+
+<input type="checkbox" value="CSS">
+CSS
+
+<input type="checkbox" value="JavaScript">
+JavaScript
+
+
+10. DROPDOWN LIST
+
+The <select> tag creates a dropdown list.
+
+The <option> tag defines dropdown options.
+
+Example:
+
+<label>Select Course:</label>
+
+<select>
+    <option>Choose Course</option>
+    <option>HTML</option>
+    <option>CSS</option>
+    <option>Java</option>
+    <option>Python</option>
+</select>
+
+
+11. TEXTAREA
+
+Textarea is used to accept
+long text or multiple lines.
+
+Example:
+
+<label>Address:</label>
+
+<textarea rows="4" cols="30">
+</textarea>
+
+
+12. SUBMIT BUTTON
+
+The submit button is used to submit
+form information.
+
+Example:
+
+<input type="submit" value="Register">
+
+
+13. RESET BUTTON
+
+The reset button clears form fields
+and restores their initial values.
+
+Example:
+
+<input type="reset" value="Clear">
+
+
+14. IMPORTANT FORM ATTRIBUTES
+
+type = Specifies the input type.
+
+name = Defines the field name.
+
+id = Defines a unique identifier.
+
+placeholder = Displays hint text.
+
+required = Makes the field mandatory.
+
+value = Specifies the input value.
+
+min = Defines minimum value.
+
+max = Defines maximum value.
+
+maxlength = Defines maximum characters.
+
+checked = Selects a checkbox or radio button
+          by default.
+
+
+==================================================
+             PRACTICAL PROGRAM
+==================================================
+
+PROGRAM: STUDENT REGISTRATION FORM
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Registration</title>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label><br>
+
+        <input type="text"
+               name="fullname"
+               placeholder="Enter Your Name"
+               required>
+
+        <br><br>
+
+        <label>Email:</label><br>
+
+        <input type="email"
+               name="email"
+               placeholder="Enter Your Email"
+               required>
+
+        <br><br>
+
+        <label>Password:</label><br>
+
+        <input type="password"
+               name="password"
+               required>
+
+        <br><br>
+
+        <label>Mobile Number:</label><br>
+
+        <input type="tel"
+               name="mobile"
+               placeholder="Enter Mobile Number">
+
+        <br><br>
+
+        <label>Date of Birth:</label><br>
+
+        <input type="date"
+               name="dob">
+
+        <br><br>
+
+        <label>Gender:</label><br>
+
+        <input type="radio"
+               name="gender"
+               value="Male">
+        Male
+
+        <input type="radio"
+               name="gender"
+               value="Female">
+        Female
+
+        <br><br>
+
+        <label>Select Course:</label><br>
+
+        <select name="course">
+
+            <option value="">Select Course</option>
+
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>Java</option>
+            <option>Python</option>
+
+        </select>
+
+        <br><br>
+
+        <label>Select Skills:</label><br>
+
+        <input type="checkbox" name="skills"
+               value="HTML"> HTML
+
+        <input type="checkbox" name="skills"
+               value="CSS"> CSS
+
+        <input type="checkbox" name="skills"
+               value="JavaScript"> JavaScript
+
+        <br><br>
+
+        <label>Address:</label><br>
+
+        <textarea name="address"
+                  rows="4"
+                  cols="30">
+        </textarea>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
+
+
+==================================================
+              HOMEWORK
+==================================================
+
+THEORY QUESTIONS:
+
+1. What is an HTML Form?
+2. Explain the use of the form tag.
+3. What is the difference between GET and POST?
+4. What is the use of a text input?
+5. Explain radio buttons and checkboxes.
+6. What is the use of the select tag?
+7. Explain the textarea tag.
+8. What is the difference between Submit
+   and Reset buttons?
+9. Explain the required attribute.
+10. What is the use of the placeholder attribute?
+
+
+PRACTICAL ASSIGNMENT:
+
+Create a College Admission Form.
+
+Requirements:
+
+1. Student Full Name
+2. Email Address
+3. Mobile Number
+4. Date of Birth
+5. Gender
+6. Select Course
+7. Select Hobbies
+8. Student Address
+9. Upload Student Photo
+10. Submit Button
+11. Reset Button
+
+Use proper labels and input types.
+
+
+REAL-WORLD TASK:
+
+Create an Online Course Registration Form
+for KRIYASH TECHNOLOGIES.
+
+Include:
+
+- Student Name
+- Email
+- Contact Number
+- Education
+- Select Course
+- Course Mode (Online / Offline)
+- Message
+- Register Button

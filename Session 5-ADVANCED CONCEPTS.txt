@@ -1,0 +1,427 @@
+Session 5-ADVANCED CONCEPTS
+
+1. HTML GLOBAL ATTRIBUTES
+
+Global attributes are attributes that can
+be used with most HTML elements.
+
+Important Global Attributes:
+
+1. id
+2. class
+3. style
+4. title
+5. hidden
+6. lang
+7. contenteditable
+
+Example:
+
+<p id="para1">Welcome to HTML</p>
+
+<p class="info">Learn Web Development</p>
+
+<p style="color:blue;">
+   This is a blue paragraph.
+</p>
+
+<p title="Information">
+   Move mouse over this text.
+</p>
+
+Explanation:
+
+id = Unique identification of an element.
+class = Groups elements for CSS styling.
+style = Adds inline CSS.
+title = Displays extra information.
+hidden = Hides an element.
+lang = Specifies the language.
+contenteditable = Makes content editable.
+
+
+2. BLOCK-LEVEL ELEMENTS
+
+Block-level elements generally start
+on a new line and take available width.
+
+Examples:
+
+<div>
+<p>
+<h1>
+<h2>
+<section>
+<header>
+<footer>
+<article>
+
+Example:
+
+<div>
+    First Block
+</div>
+
+<div>
+    Second Block
+</div>
+
+
+3. INLINE ELEMENTS
+
+Inline elements do not normally start
+on a new line.
+
+They occupy only the required space.
+
+Examples:
+
+<span>
+<a>
+<b>
+<strong>
+<i>
+<em>
+<img>
+<label>
+
+Example:
+
+<p>
+    Welcome to
+    <b>HTML</b>
+    Training.
+</p>
+
+
+4. DIFFERENCE BETWEEN BLOCK AND INLINE
+
+BLOCK ELEMENT:
+- Starts on a new line.
+- Generally takes full available width.
+- Used for page structure.
+
+INLINE ELEMENT:
+- Does not start on a new line.
+- Takes required content width.
+- Used inside text or other content.
+
+
+5. HTML ENTITIES
+
+HTML Entities are special codes used
+to display reserved characters and symbols.
+
+Examples:
+
+&amp;    = &
+&lt;     = <
+&gt;     = >
+&quot;   = "
+&nbsp;   = Non-breaking space
+&copy;   = ©
+&reg;    = ®
+&euro;   = €
+
+Example:
+
+<p>HTML &amp; CSS</p>
+
+<p>Copyright &copy; 2026</p>
+
+<p>5 &lt; 10</p>
+
+
+6. HTML CHARACTER ENCODING
+
+Character encoding defines how characters
+are represented in a webpage.
+
+UTF-8 is the recommended encoding.
+
+Example:
+
+<meta charset="UTF-8">
+
+It supports different languages,
+numbers and special characters.
+
+
+7. FILE UPLOAD INPUT
+
+The file input allows users to upload
+files through an HTML form.
+
+Example:
+
+<form>
+    <label>Upload Photo:</label>
+
+    <input type="file"
+           name="photo"
+           accept="image/*">
+</form>
+
+Important Attributes:
+
+type="file" = Allows file selection.
+accept = Specifies accepted file types.
+multiple = Allows multiple file selection.
+
+
+8. HTML FORM VALIDATION
+
+HTML provides built-in validation
+for form inputs.
+
+Important Attributes:
+
+required = Field must be filled.
+minlength = Minimum character length.
+maxlength = Maximum character length.
+min = Minimum numeric value.
+max = Maximum numeric value.
+pattern = Defines an input pattern.
+type="email" = Validates email format.
+
+Example:
+
+<form>
+
+    <label>Name:</label>
+
+    <input type="text"
+           minlength="3"
+           maxlength="30"
+           required>
+
+    <br><br>
+
+    <label>Email:</label>
+
+    <input type="email" required>
+
+    <br><br>
+
+    <label>Age:</label>
+
+    <input type="number"
+           min="18"
+           max="60">
+
+    <br><br>
+
+    <button type="submit">
+        Register
+    </button>
+
+</form>
+
+
+9. HTML META TAGS
+
+Meta tags provide information
+about a webpage.
+
+They are placed inside the <head> section.
+
+Important Meta Tags:
+
+1. Character Encoding
+
+<meta charset="UTF-8">
+
+2. Viewport
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+3. Description
+
+<meta name="description"
+content="Learn HTML and Web Development">
+
+4. Keywords
+
+<meta name="keywords"
+content="HTML, CSS, JavaScript">
+
+5. Author
+
+<meta name="author"
+content="Yashwant Ghole">
+
+
+10. SEO BASICS
+
+SEO stands for Search Engine Optimization.
+
+SEO helps search engines understand
+webpage content and can improve
+website visibility in search results.
+
+Basic HTML SEO Techniques:
+
+1. Use meaningful page titles.
+2. Add meta descriptions.
+3. Use proper heading structure.
+4. Add descriptive image alt text.
+5. Use meaningful URLs.
+6. Create useful page content.
+7. Use semantic HTML elements.
+
+Example:
+
+<head>
+
+    <title>HTML Training - KRIYASH TECHNOLOGIES</title>
+
+    <meta name="description"
+    content="Learn HTML with practical training.">
+
+</head>
+
+Note:
+Meta keywords are not a useful ranking
+factor for major search engines.
+
+
+==================================================
+             PRACTICAL PROGRAM
+==================================================
+
+PROGRAM: STUDENT REGISTRATION FORM
+WITH HTML5 VALIDATION
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+    content="Student Registration Form">
+
+    <title>Student Registration</title>
+
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label><br>
+
+        <input type="text"
+               name="name"
+               placeholder="Enter Name"
+               minlength="3"
+               required>
+
+        <br><br>
+
+        <label>Email:</label><br>
+
+        <input type="email"
+               name="email"
+               placeholder="Enter Email"
+               required>
+
+        <br><br>
+
+        <label>Mobile Number:</label><br>
+
+        <input type="tel"
+               name="mobile"
+               pattern="[0-9]{10}"
+               maxlength="10"
+               placeholder="10 Digit Mobile Number"
+               required>
+
+        <br><br>
+
+        <label>Age:</label><br>
+
+        <input type="number"
+               name="age"
+               min="18"
+               max="60"
+               required>
+
+        <br><br>
+
+        <label>Upload Photo:</label><br>
+
+        <input type="file"
+               name="photo"
+               accept="image/*">
+
+        <br><br>
+
+        <button type="submit">
+            Submit
+        </button>
+
+        <button type="reset">
+            Clear
+        </button>
+
+    </form>
+
+</body>
+</html>
+
+
+==================================================
+                  HOMEWORK
+==================================================
+
+THEORY QUESTIONS:
+
+1. What are Global Attributes?
+2. Explain id and class attributes.
+3. What are Block-Level Elements?
+4. What are Inline Elements?
+5. Differentiate Block and Inline Elements.
+6. What are HTML Entities?
+7. What is UTF-8?
+8. Explain HTML Form Validation.
+9. What are Meta Tags?
+10. What is SEO?
+
+PRACTICAL ASSIGNMENT:
+
+Create an Advanced Student Registration Form.
+
+Requirements:
+
+1. Full Name
+2. Email
+3. Mobile Number
+4. Password
+5. Age
+6. Date of Birth
+7. Gender
+8. Course Selection
+9. Upload Photo
+10. Address
+11. Required Validation
+12. Submit and Reset Buttons
+
+REAL-WORLD TASK:
+
+Create a Course Admission Form for
+KRIYASH TECHNOLOGIES.
+
+Use:
+- HTML5 Meta Tags
+- Form Validation
+- File Upload
+- Proper Labels
+- Semantic HTML

@@ -1,0 +1,394 @@
+Session 4-SEMANTIC ELEMENTS AND MULTIMEDIA
+
+1. WHAT IS HTML5?
+
+HTML5 is the latest major version of HTML.
+
+HTML5 provides new elements and features
+to create modern websites.
+
+Features of HTML5:
+
+1. Semantic Elements
+2. Audio Support
+3. Video Support
+4. Graphics Support
+5. Improved Forms
+6. Better Website Structure
+
+
+2. WHAT ARE SEMANTIC ELEMENTS?
+
+Semantic elements clearly describe
+their meaning to browsers and developers.
+
+Important Semantic Elements:
+
+<header>    = Defines page header
+<nav>       = Defines navigation links
+<main>      = Defines main content
+<section>   = Defines a section
+<article>   = Defines independent content
+<aside>     = Defines side content
+<footer>    = Defines page footer
+
+
+3. HEADER TAG
+
+The <header> tag defines the header
+of a webpage or section.
+
+Example:
+
+<header>
+    <h1>KRIYASH TECHNOLOGIES</h1>
+    <p>Learn • Code • Build</p>
+</header>
+
+
+4. NAVIGATION TAG
+
+The <nav> tag defines navigation links.
+
+Example:
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+
+5. MAIN TAG
+
+The <main> tag defines the main content
+of a webpage.
+
+Example:
+
+<main>
+    <h2>Welcome to Our Website</h2>
+    <p>Learn web development.</p>
+</main>
+
+
+6. SECTION TAG
+
+The <section> tag defines a separate
+section of webpage content.
+
+Example:
+
+<section>
+    <h2>Our Courses</h2>
+    <p>We provide IT training.</p>
+</section>
+
+
+7. ARTICLE TAG
+
+The <article> tag defines independent
+content like a blog post or news article.
+
+Example:
+
+<article>
+    <h2>Introduction to HTML</h2>
+    <p>HTML is used to create web pages.</p>
+</article>
+
+
+8. ASIDE TAG
+
+The <aside> tag defines additional content
+related to the main content.
+
+Example:
+
+<aside>
+    <h3>Related Courses</h3>
+    <p>Java, Python, Web Development</p>
+</aside>
+
+
+9. FOOTER TAG
+
+The <footer> tag defines the bottom
+section of a webpage.
+
+Example:
+
+<footer>
+    <p>Copyright 2026 KRIYASH TECHNOLOGIES</p>
+</footer>
+
+
+10. DIV TAG
+
+The <div> tag is a block-level container.
+
+It is used to group HTML elements
+for styling and layout.
+
+Example:
+
+<div>
+    <h2>About Us</h2>
+    <p>We provide IT training.</p>
+</div>
+
+
+11. SPAN TAG
+
+The <span> tag is an inline container.
+
+It is used to style a small part
+of text or content.
+
+Example:
+
+<p>
+    Welcome to
+    <span style="color:blue;">
+        HTML Training
+    </span>
+</p>
+
+
+12. DIFFERENCE BETWEEN DIV AND SPAN
+
+DIV:
+- Block-level element.
+- Starts on a new line.
+- Used to group larger sections.
+
+SPAN:
+- Inline element.
+- Does not start on a new line.
+- Used to style small text portions.
+
+
+==================================================
+              MULTIMEDIA TAGS
+==================================================
+
+13. AUDIO TAG
+
+The <audio> tag is used to add audio
+to a webpage.
+
+Example:
+
+<audio controls>
+    <source src="song.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+</audio>
+
+Important Attributes:
+
+controls = Displays audio controls.
+autoplay = Starts audio automatically.
+loop     = Repeats audio.
+muted    = Mutes audio.
+
+
+14. VIDEO TAG
+
+The <video> tag is used to display
+videos on a webpage.
+
+Example:
+
+<video width="400" height="250" controls>
+
+    <source src="video.mp4"
+            type="video/mp4">
+
+    Your browser does not support video.
+
+</video>
+
+Important Attributes:
+
+controls = Displays video controls.
+width    = Sets video width.
+height   = Sets video height.
+autoplay = Starts video automatically.
+loop     = Repeats video.
+muted    = Mutes video.
+
+
+15. IFRAME TAG
+
+The <iframe> tag is used to display
+another webpage or embedded content
+inside the current webpage.
+
+Example:
+
+<iframe
+    src="https://example.com"
+    width="500"
+    height="300"
+    title="Example Website">
+</iframe>
+
+Uses:
+
+1. Displaying maps.
+2. Embedding videos.
+3. Displaying external webpages.
+4. Embedding online content.
+
+
+==================================================
+           HTML5 WEBSITE STRUCTURE
+==================================================
+
+        +----------------------+
+        |        HEADER        |
+        |  Website Logo/Name   |
+        +----------------------+
+        |      NAVIGATION      |
+        | Home About Contact   |
+        +----------------------+
+        |                      |
+        |        MAIN          |
+        |                      |
+        |  +----------------+  |
+        |  |    SECTION     |  |
+        |  +----------------+  |
+        |                      |
+        |  +----------------+  |
+        |  |    ARTICLE     |  |
+        |  +----------------+  |
+        |                      |
+        +----------------------+
+        |        FOOTER        |
+        +----------------------+
+
+
+==================================================
+              PRACTICAL PROGRAM
+==================================================
+
+PROGRAM: KRIYASH TECHNOLOGIES WEBPAGE
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>KRIYASH TECHNOLOGIES</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>KRIYASH TECHNOLOGIES</h1>
+        <p>LEARN • CODE • BUILD</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to KRIYASH</h2>
+            <p>Learn practical IT skills.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                We provide IT training and
+                software development services.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Our Courses</h2>
+
+            <article>
+                <h3>HTML</h3>
+                <p>Learn website structure.</p>
+            </article>
+
+            <article>
+                <h3>Java</h3>
+                <p>Learn Java programming.</p>
+            </article>
+
+            <article>
+                <h3>Python</h3>
+                <p>Learn Python programming.</p>
+            </article>
+
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@example.com</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 KRIYASH TECHNOLOGIES</p>
+    </footer>
+
+</body>
+</html>
+
+
+==================================================
+                  HOMEWORK
+==================================================
+
+THEORY QUESTIONS:
+
+1. What is HTML5?
+2. What are Semantic Elements?
+3. Explain the header and footer tags.
+4. What is the use of the nav tag?
+5. Explain section and article tags.
+6. What is the difference between div and span?
+7. Explain the audio tag.
+8. Explain the video tag.
+9. What is the use of iframe?
+10. Write any five HTML5 semantic elements.
+
+
+PRACTICAL ASSIGNMENT:
+
+Create a Personal Portfolio Website.
+
+Requirements:
+
+1. Header with your name.
+2. Navigation menu.
+3. About Me section.
+4. Education section.
+5. Skills section.
+6. Courses section.
+7. Add one audio file.
+8. Add one video file.
+9. Add a footer.
+
+REAL-WORLD TASK:
+
+Create a KRIYASH TECHNOLOGIES
+Course Information Website.
+
+Use:
+- Header
+- Navigation
+- Main
+- Section
+- Article
+- Footer

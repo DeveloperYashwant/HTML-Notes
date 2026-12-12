@@ -1,0 +1,428 @@
+=Session 7-COMPLETE HTML REVISION
+
+1. IMPORTANT HTML INTERVIEW QUESTIONS
+--------------------------------------------------
+
+Q1. What is HTML?
+
+Ans:
+HTML stands for HyperText Markup Language.
+It is used to create the structure of
+web pages and websites.
+
+Q2. Who developed HTML?
+
+Ans:
+HTML was originally developed by
+Tim Berners-Lee.
+
+Q3. What is an HTML Tag?
+
+Ans:
+An HTML tag is a keyword enclosed
+within angle brackets.
+
+Example:
+<h1>Welcome</h1>
+
+Q4. What is an HTML Element?
+
+Ans:
+An HTML element consists of an opening tag,
+content and a closing tag.
+
+Example:
+<p>Hello Students</p>
+
+Q5. What is the difference between HTML
+and HTML5?
+
+Ans:
+HTML5 is the fifth major version of HTML.
+It introduced semantic elements, native
+audio and video support and improved forms.
+
+Q6. What is the use of the DOCTYPE declaration?
+
+Ans:
+<!DOCTYPE html> tells the browser
+that the document uses HTML5.
+
+Q7. What is the difference between
+id and class?
+
+Ans:
+id:
+- Used to identify a unique element.
+- Selected using # in CSS.
+
+class:
+- Used to group multiple elements.
+- Selected using . in CSS.
+
+Q8. What is the difference between
+GET and POST?
+
+Ans:
+
+GET:
+- Sends data through URL parameters.
+- Suitable for retrieving data.
+
+POST:
+- Sends data in the request body.
+- Suitable for submitting data.
+
+Q9. What is the use of the alt attribute?
+
+Ans:
+The alt attribute provides alternative
+text for an image.
+
+Q10. What is a Hyperlink?
+
+Ans:
+A hyperlink is used to connect one
+webpage to another webpage or resource.
+
+Example:
+<a href="home.html">Home</a>
+
+Q11. What is the use of the iframe tag?
+
+Ans:
+It is used to embed another webpage
+or external content inside a webpage.
+
+Q12. What are Semantic Elements?
+
+Ans:
+Semantic elements clearly describe
+the meaning of webpage content.
+
+Examples:
+<header>, <footer>, <nav>, <article>
+
+Q13. What is the use of the meta tag?
+
+Ans:
+Meta tags provide information about
+a webpage, such as character encoding,
+description and viewport settings.
+
+Q14. What is the use of the form tag?
+
+Ans:
+The form tag is used to collect
+user information.
+
+Q15. What is the difference between
+radio buttons and checkboxes?
+
+Ans:
+Radio Button:
+Normally allows one selection
+from a group.
+
+Checkbox:
+Allows multiple selections.
+
+
+==================================================
+2. IMPORTANT HTML MCQs
+==================================================
+
+1. What does HTML stand for?
+
+A) Hyper Text Markup Language
+B) High Text Machine Language
+C) Hyper Tool Markup Language
+D) Home Text Markup Language
+
+2. Which tag creates the largest heading?
+
+A) <h6>
+B) <h1>
+C) <head>
+D) <p>
+
+3. Which tag is used for a paragraph?
+
+A) <h1>
+B) <br>
+C) <p>
+D) <div>
+
+4. Which tag inserts an image?
+
+A) <image>
+B) <img>
+C) <picture>
+D) <src>
+
+5. Which attribute specifies an image path?
+
+A) href
+B) alt
+C) src
+D) link
+
+6. Which tag creates a hyperlink?
+
+A) <a>
+B) <link>
+C) <href>
+D) <url>
+
+7. Which tag creates an ordered list?
+
+A) <ul>
+B) <ol>
+C) <li>
+D) <dl>
+
+8. Which tag creates a table row?
+
+A) <td>
+B) <th>
+C) <tr>
+D) <table>
+
+9. Which input type is used for passwords?
+
+A) text
+B) email
+C) password
+D) number
+
+10. Which tag is used to create a form?
+
+A) <input>
+B) <form>
+C) <label>
+D) <button>
+
+11. Which attribute makes an input mandatory?
+
+A) checked
+B) placeholder
+C) required
+D) value
+
+12. Which tag is used to play video?
+
+A) <media>
+B) <movie>
+C) <video>
+D) <play>
+
+13. Which tag defines navigation links?
+
+A) <nav>
+B) <main>
+C) <aside>
+D) <footer>
+
+14. Which attribute opens a link in a new tab?
+
+A) new
+B) target="_blank"
+C) open
+D) tab
+
+15. Which declaration specifies HTML5?
+
+A) <html5>
+B) <doctype>
+C) <!DOCTYPE html>
+D) <version>
+
+
+==================================================
+3. MCQ ANSWER KEY
+==================================================
+
+1. A - Hyper Text Markup Language
+2. B - <h1>
+3. C - <p>
+4. B - <img>
+5. C - src
+6. A - <a>
+7. B - <ol>
+8. C - <tr>
+9. C - password
+10. B - <form>
+11. C - required
+12. C - <video>
+13. A - <nav>
+14. B - target="_blank"
+15. C - <!DOCTYPE html>
+
+
+==================================================
+4. IMPORTANT PRACTICAL PROGRAMS
+==================================================
+
+PROGRAM 1:
+Create a webpage using all heading tags.
+
+PROGRAM 2:
+Create an ordered and unordered list
+of 5 programming languages.
+
+PROGRAM 3:
+Create a student information table
+with Roll No, Name and Marks.
+
+PROGRAM 4:
+Create a login form using:
+- Username
+- Password
+- Submit Button
+
+PROGRAM 5:
+Create a student registration form using:
+- Name
+- Email
+- Mobile
+- Gender
+- Course
+- Address
+
+PROGRAM 6:
+Add an image and hyperlink
+to your webpage.
+
+PROGRAM 7:
+Create a webpage using semantic tags.
+
+PROGRAM 8:
+Create a personal portfolio website.
+
+
+==================================================
+5. FILL IN THE BLANKS
+==================================================
+
+1. HTML stands for __________.
+
+2. The ______ tag is used for paragraphs.
+
+3. The ______ attribute specifies
+   an image location.
+
+4. The ______ tag creates hyperlinks.
+
+5. The ______ tag creates an ordered list.
+
+6. The ______ tag is used to create tables.
+
+7. The ______ tag is used for video.
+
+8. The ______ attribute makes a field mandatory.
+
+9. HTML5 uses ______ as its recommended
+   character encoding.
+
+10. The ______ tag defines webpage navigation.
+
+
+ANSWER KEY:
+
+1. HyperText Markup Language
+2. <p>
+3. src
+4. <a>
+5. <ol>
+6. <table>
+7. <video>
+8. required
+9. UTF-8
+10. <nav>
+
+
+==================================================
+6. TRUE OR FALSE
+==================================================
+
+1. HTML is a programming language.
+2. HTML uses tags to structure webpages.
+3. The <img> tag requires a closing tag.
+4. The <h1> tag defines a heading.
+5. CSS is used for webpage styling.
+6. The <form> tag collects user information.
+7. Radio buttons allow multiple selections
+   in a normal radio group.
+8. The <footer> tag defines footer content.
+9. JavaScript adds interactivity.
+10. The <title> tag is placed inside head.
+
+ANSWER KEY:
+
+1. False
+2. True
+3. False
+4. True
+5. True
+6. True
+7. False
+8. True
+9. True
+10. True
+
+
+==================================================
+7. FINAL PRACTICAL TEST
+==================================================
+
+TIME: 60 MINUTES
+TOTAL MARKS: 30
+
+Q1. Create a webpage using:
+    Heading, Paragraph and Formatting.
+    Marks: 5
+
+Q2. Create an ordered list and
+    unordered list.
+    Marks: 5
+
+Q3. Create a Student Information Table.
+    Marks: 5
+
+Q4. Create a Student Registration Form.
+    Marks: 10
+
+Q5. Add an image and hyperlink.
+    Marks: 5
+
+
+==================================================
+8. REAL-WORLD ASSIGNMENT
+==================================================
+
+PROJECT: KRIYASH TECHNOLOGIES WEBSITE
+
+Create a complete HTML5 website.
+
+Requirements:
+
+1. Website Header
+2. Logo and Navigation
+3. About Company
+4. IT Courses
+5. Course Details
+6. Trainer Information
+7. Student Registration Form
+8. Contact Information
+9. Footer
+
+Rules:
+
+- Use HTML5 structure.
+- Use semantic elements.
+- Use proper headings.
+- Use images and hyperlinks.
+- Use tables where required.
+- Use form validation.
+- Maintain proper indentation.
+
